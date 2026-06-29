@@ -1,0 +1,14 @@
+# Visual Studio cache / IDE files
+.vs/
+*.vcxproj.user
+
+# Build intermediates
+[Dd]ebug/
+[Rr]elease/
+x64/
+*.obj
+*.ilk
+*.pdb
+*.idb
+*.log
+*.tlog
