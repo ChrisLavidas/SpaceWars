@@ -1,8 +1,7 @@
-# Space Wars — 2 Player Space Battle
+# Space Wars: 2 Player Space Battle
 
 > **Coursework project** for the **C++ Programming** course at the
-> **Athens University of Economics and Business (AUEB)**, Department of Informatics — **3rd semester**.
-> Author: **Christos Lavidas**
+> **Athens University of Economics and Business (AUEB)**, Department of Informatics **3rd semester**.
 
 ---
 
